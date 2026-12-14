@@ -1,5 +1,5 @@
 > ⚠️ **This project is no longer active and has been merged into Auryn:**  
-> [https://github.com/FalkorDB/code-graph](https://github.com/FalkorDB/Auryn)
+> [https://github.com/FalkorDB/Auryn](https://github.com/FalkorDB/Auryn)
 ---
 
 [![Try Free](https://img.shields.io/badge/Try%20Free-FalkorDB%20Cloud-FF8101?labelColor=FDE900&link=https://app.falkordb.cloud)](https://app.falkordb.cloud)
